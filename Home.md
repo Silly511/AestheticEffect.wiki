@@ -1,1 +1,1 @@
-Currently the only block is the hologram projector. It allows you to create 3D holograms using a very basic coding language.
+Currently the only block is the hologram projector. You can find out more <a href="https://github.com/Silly511/AestheticEffect/wiki/Hologram-Projector">here</a>.
