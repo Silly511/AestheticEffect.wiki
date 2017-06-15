@@ -1,0 +1,1 @@
+Currently the only block is the hologram projector. It allows you to create 3D holograms using a very basic coding language.
