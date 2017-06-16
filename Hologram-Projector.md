@@ -18,7 +18,7 @@ Once you're done adding vertexes then use `====` to exit draw mode. If you don't
 #### Command List
 List of all commands and what they do.
 
-* `translate: <x>, <y>, <z>`: Adds a offset to every shape drawn after it. Note for people who are used to how Open GL uses translate, this _adds_ to the translation, not sets it. This is to make up for the fact that you can't push or pop matrixes.
+* `translate: <x>, <y>, <z>`: Adds an offset to every shape drawn after it. Note for people who are used to how Open GL uses translate, this _adds_ to the translation, not sets it. This is to make up for the fact that you can't push or pop matrixes.
 * `resetTranslate`: Resets the translation back to zero.
 * `lineWidth: <width>`: Sets the width of all lines rendered after it. Default is two.
 * `color: <color>, <transparency>`: Sets the default color for all vertexes drawn after it. `<color>` is in hex notation beginning with a hashtag, and `<transparency>` is a floating point from one to zero.
