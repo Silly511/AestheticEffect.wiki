@@ -1,5 +1,7 @@
 The hologram projector allows you to create 3D holograms using a very basic coding language. In the GUI you can type in your code or import it from a file. You can also export code to a file to give to other people or use the same code in multiple different places. You can download a very basic script <a href="https://gist.githubusercontent.com/Silly511/a37084c2ad5413b831b088733d3501b3/raw/9e03d0ccf9992535b48afa6f5e9b8c322b1dbf66/demo.glcode">here</a>. Make sure to save it with a .glcode extension.
 
+When broken it will retain the code inside the item.
+
 ## Code Syntax
 Each line is a different command. Empty lines or lines that begin with `//` are ignored. You call commands using `<command>: <argument 1>, <argument 2>, <argument 3>, etc.` Replace `<command>` with the command you want and list the arguments after the colon in a comma separated list. Arguments are basically what options you want the command to execute with.
 
@@ -22,10 +24,12 @@ List of all commands and what they do.
 * `resetTranslate`: Resets the translation back to zero.
 * `lineWidth: <width>`: Sets the width of all lines rendered after it. Default is two.
 * `color: <color>, <transparency>`: Sets the default color for all vertexes drawn after it. `<color>` is in hex notation beginning with a hashtag, and `<transparency>` is a floating point from one to zero.
-* `rotate: <angle>, <x>, <y>, <z>`: Rotates everything rendered after it by `<angle>`. `<x>`, `<y>`, and `<z>` are booleans that specifies which axis to rotate around. __Currently kinda buggy.__
+* `rotate: <angle>, <axis>`: Rotates everything rendered after it by `<angle>`. `<axis>` is can one to three letters long and each letter will specifiy an axis to rotate around. So using `x` as the axis will rotate around the X axis. Using `xy` will rotate around the X and Y axes. etc.
 * `addVertex: <x>, <y>, <z>, <optional color>`: Adds a vertex at `<x> <y> <z>`. `<color>` is optional, if excluded it will use the color specified by the `color` command. Can only be used while in draw mode.
+* `addQuad: <x>, <y>, <z>, <size>, <optional color>`: Helper command that adds a quad at `<x> <y> <z>` with `<size>`. If specified, `<color>` is used as the color. This is the same as using `addVertex` to add the individual vertexes but is meant to make create simple shapes require less commands. Can only be used when drawing quads.
+* `addTriangle: <x>, <y>, <z>, <size>, <optional color>`: Same thing as `addQuad` except adds a triangle.
 
-More commands will be added soon. Remember this mod is in early beta and is very content lacking.
+More commands will be added soon. Remember this mod is in early beta and is very content lacking. I hope to allow access to almost every OpenGL command once this mod is fully released.
 
 ## Crafting
 <img src="http://minecraftrecipedesigner.com/creations/210577.png">
