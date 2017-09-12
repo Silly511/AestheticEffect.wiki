@@ -23,7 +23,7 @@ List of all commands and what they do.
 * `translate: <x>, <y>, <z>`: Adds an offset to every shape drawn after it. Note for people who are used to how Open GL uses translate, this _adds_ to the translation, not sets it. This is to make up for the fact that you can't push or pop matrixes.
 * `resetTranslate`: Resets the translation back to zero.
 * `lineWidth: <width>`: Sets the width of all lines rendered after it. Default is two.
-* `color: <color>, <transparency>`: Sets the default color for all vertexes drawn after it. `<color>` is in hex notation beginning with a hashtag, and `<transparency>` is a floating point from one to zero.
+* `color: <color>, <optional transparency>`: Sets the default color for all vertexes drawn after it. `<color>` is in hex notation beginning with a hashtag, and `<transparency>` is a floating point from one to zero. If `<transparency>` is excluded it will default to 1.0.
 * `rotate: <angle>, <axis>`: Rotates everything rendered after it by `<angle>`. `<axis>` is can one to three letters long and each letter will specifiy an axis to rotate around. So using `x` as the axis will rotate around the X axis. Using `xy` will rotate around the X and Y axes. etc.
 * `addVertex: <x>, <y>, <z>, <optional color>`: Adds a vertex at `<x> <y> <z>`. `<color>` is optional, if excluded it will use the color specified by the `color` command. Can only be used while in draw mode.
 * `addQuad: <x>, <y>, <z>, <size>, <optional color>`: Helper command that adds a quad at `<x> <y> <z>` with `<size>`. If specified, `<color>` is used as the color. This is the same as using `addVertex` to add the individual vertexes but is meant to make create simple shapes require less commands. Can only be used when drawing quads.
